@@ -2,8 +2,6 @@ import { Link, useParams } from "react-router-dom";
 import { initialEtudiants } from "../data/student";
 import "./DetailEtudiant.css";
 
-const IMAGE_PAR_DEFAUT = "https://randomuser.me/api/portraits/lego/1.jpg";
-
 function DetailEtudiant() {
   const { id } = useParams();
 
@@ -30,7 +28,7 @@ function DetailEtudiant() {
 
       <div className="detail-card">
         <img
-          src={etudiant.image || IMAGE_PAR_DEFAUT}
+          src={etudiant.image }
           alt={`${etudiant.prenom} ${etudiant.nom}`}
         />
 
