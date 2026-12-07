@@ -1,0 +1,17 @@
+.site-header {
+  padding: 26px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #1d4ed8, #2563eb, #3b82f6);
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  color: white;
+}
+
+.site-header p {
+  margin: 0;
+  color: #dbeafe;
+}

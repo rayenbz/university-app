@@ -1,0 +1,40 @@
+import image from "../assets/react.svg";
+
+export const initialEtudiants = [
+  {
+    id: 1,
+    nom: "Bzeouich",
+    prenom: "Rayen",
+    email: "rayenbzeouich69@gmail.com",
+    telephone: "29050720",
+    filiere: "Informatique",
+    anneeEtude: "2026-2027",
+    groupe: "LCS2-GLSI_D",
+    ville: "Moknine",
+    image: image,
+  },
+  {
+    id: 2,
+    nom: "Boubaker",
+    prenom: "Slim",
+    email: "slim@example.com",
+    telephone: "20123456",
+    filiere: "Informatique",
+    anneeEtude: "2026-2027",
+    groupe: "LCS2-GLSI_D",
+    ville: "Mahdia",
+    image: image,
+  },
+  {
+    id: 3,
+    nom: "BEN RABEA",
+    prenom: "Youssef",
+    email: "youssef@gmail.com",
+    telephone: "20123456",
+    filiere: "Informatique",
+    anneeEtude: "2026-2027",
+    groupe: "LCS2-GLSI_D",
+    ville: "Bkalta",
+    image: image,
+  },
+];

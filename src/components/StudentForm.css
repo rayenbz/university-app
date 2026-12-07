@@ -1,0 +1,84 @@
+.student-form {
+  max-width: 550px;
+  margin: 0 auto 30px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  background-color: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.student-form h2 {
+  margin-bottom: 10px;
+  color: #2563eb;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.student-form label {
+  margin-top: 6px;
+  color: #333;
+  font-weight: 600;
+}
+
+.student-form input,
+.student-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.student-form input:focus,
+.student-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+.student-form input[type="file"] {
+  background-color: #f9fafb;
+  cursor: pointer;
+}
+
+.apercu-image {
+  width: 80px;
+  height: 80px;
+  margin: 8px auto 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.student-form .form-actions button {
+  flex: 1;
+  margin-top: 0;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.student-form .form-actions button:hover {
+  background-color: #1d4ed8;
+}
+
+.student-form .form-actions .btn-annuler {
+  background-color: #6b7280;
+}
+
+.student-form .form-actions .btn-annuler:hover {
+  background-color: #4b5563;
+}

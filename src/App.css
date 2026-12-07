@@ -1,137 +1,41 @@
-.actions {
-  display: flex;
-  justify-content: center;
-  padding: 24px 20px 0;
-  background-color: #f3f4f6;
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1126px;
+  margin: 0 auto;
+  padding: 32px 20px 56px;
+  text-align: center;
 }
 
-.actions button,
-.carte-actions button {
-  cursor: pointer;
+.message {
+  padding: 30px;
+  font-size: 1.1rem;
+  color: #374151;
+}
+
+.message-erreur {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 18px 20px;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+}
+
+.message-erreur p {
+  margin-bottom: 12px;
+}
+
+.message-erreur button {
+  padding: 8px 16px;
   border: none;
   border-radius: 8px;
-  padding: 10px 16px;
-  font-size: 14px;
-  background-color: #2563eb;
+  background-color: #dc2626;
   color: white;
+  font-weight: bold;
 }
 
-.actions button:hover,
-.carte-actions button:hover {
-  background-color: #1d4ed8;
-}
-
-.carte-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 12px;
-}
-
-.btn-modifier {
-  background-color: #d97706 !important;
-}
-
-.btn-modifier:hover {
-  background-color: #b45309 !important;
-}
-
-.btn-annuler {
-  background-color: #6b7280 !important;
-}
-
-.btn-annuler:hover {
-  background-color: #4b5563 !important;
-}
-
-.formulaire-modification {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.formulaire-modification input {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 8px 10px;
-  border: 1px solid #d1d5db;
-  border-radius: 8px;
-  font-size: 14px;
-}
-
-.btn-supprimer {
-  background-color: #dc2626 !important;
-}
-
-.btn-supprimer:hover {
-  background-color: #b91c1c !important;
-}
-
-.cartes-container {
-  display: flex;
-  justify-content: center;
-  align-items: stretch;
-  flex-wrap: wrap;
-  gap: 25px;
-  padding: 40px 20px;
-  min-height: calc(100vh - 80px);
-  background-color: #f3f4f6;
-  box-sizing: border-box;
-}
-
-.carte {
-  background-color: white;
-  width: 280px;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  box-sizing: border-box;
-}
-
-.carte:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-}
-
-.carte img {
-  width: 90px;
-  height: 90px;
-  object-fit: contain;
-  margin-bottom: 15px;
-}
-
-.carte h2 {
-  color: #2563eb;
-  font-size: 22px;
-  margin-bottom: 20px;
-}
-
-.carte p {
-  color: #374151;
-  font-size: 14px;
-  margin: 12px 0;
-  overflow-wrap: anywhere;
-}
-
-.carte a {
-  color: #2563eb;
-  text-decoration: none;
-}
-
-.carte a:hover {
-  text-decoration: underline;
-}
-
-@media (max-width: 600px) {
-  .cartes-container {
-    padding: 20px 10px;
-  }
-
-  .carte {
-    width: 100%;
-    max-width: 350px;
-  }
+.message-erreur button:hover {
+  background-color: #b91c1c;
 }

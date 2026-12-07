@@ -1,0 +1,97 @@
+.carte {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  text-align: center;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.carte:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.carte img {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 14px;
+  border: 3px solid #dbeafe;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.carte h2 {
+  margin-bottom: 12px;
+  color: #1d4ed8;
+  font-size: 1.2rem;
+}
+
+.carte p {
+  margin: 6px 0;
+  color: #374151;
+  font-size: 0.92rem;
+  overflow-wrap: anywhere;
+}
+
+.carte-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.carte-actions button,
+.carte-actions .btn-details {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-afficher {
+  background-color: #e5e7eb !important;
+  color: #374151 !important;
+}
+
+.btn-details {
+  background-color: #0f766e;
+}
+
+.btn-modifier {
+  background-color: #d97706;
+}
+
+.btn-modifier:hover {
+  background-color: #b45309;
+}
+
+.btn-supprimer {
+  background-color: #dc2626;
+}
+
+.btn-supprimer:hover {
+  background-color: #b91c1c;
+}
+
+.carte-contact {
+  margin-top: 14px;
+  font-size: 0.85rem;
+}
+
+.carte-contact a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.carte-contact a:hover {
+  text-decoration: underline;
+}

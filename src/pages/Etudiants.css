@@ -1,0 +1,56 @@
+.etudiants-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.etudiants-container h1 {
+  color: #111827;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+.etudiants-toolbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.etudiants-toolbar input {
+  width: min(420px, 100%);
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.etudiants-toolbar input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+.btn-ajouter {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.btn-ajouter:hover {
+  background-color: #1d4ed8;
+}
+
+.etudiants-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.etudiants-vide {
+  padding: 30px;
+  color: #6b7280;
+}
